@@ -80,3 +80,4 @@ else:
 
 total3 = after_discount3 + delivery_fee3
 print(f"Order 3: RM{total3:.2f}")
+
